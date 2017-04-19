@@ -1,0 +1,41 @@
+#This is an informal documentation of the API as it currently stands **18 April 2017**
+##Budget Expense endpoints
+###(examples are shown using "FY13-14" for the fiscal year parameter
+####http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/accounts/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_description": "Accounting and Auditing Services",
+    "total": "4253658"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_description": "Adjustments: Miscellaneous Payroll (Not Subject to Retirement)",
+    "total": "-5030292"
+  },
+  ...
+```
+####http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/funds/FY13-14
+returns an array with items like: 
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "2012 Refunding Reassessment Bonds-Debt Service",
+    "total": "432991"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "Alameda County: Emergency Dispatch Service Supplemental Assessment",
+    "total": "1913935"
+  },
+  ...
+```
+
+##Budget Revenue endpoints
