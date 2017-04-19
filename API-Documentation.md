@@ -1,6 +1,6 @@
 # This is an informal documentation of the API as it currently stands **18 April 2017**
 ## Budget Expense endpoints
-### (examples are shown using "FY13-14" for the fiscal year parameter
+### (examples are shown using "FY13-14" for the fiscal year parameter)
 #### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/
 returns an array with items like:
 ```
