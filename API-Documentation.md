@@ -1,7 +1,7 @@
-#This is an informal documentation of the API as it currently stands **18 April 2017**
-##Budget Expense endpoints
-###(examples are shown using "FY13-14" for the fiscal year parameter
-####http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/accounts/FY13-14
+# This is an informal documentation of the API as it currently stands **18 April 2017**
+## Budget Expense endpoints
+### (examples are shown using "FY13-14" for the fiscal year parameter
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/accounts/FY13-14
 returns an array with items like:
 ```
 [
@@ -19,7 +19,7 @@ returns an array with items like:
   },
   ...
 ```
-####http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/funds/FY13-14
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/funds/FY13-14
 returns an array with items like: 
 ```
 [
@@ -38,4 +38,4 @@ returns an array with items like:
   ...
 ```
 
-##Budget Revenue endpoints
+## Budget Revenue endpoints
