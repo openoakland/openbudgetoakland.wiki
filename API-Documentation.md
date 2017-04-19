@@ -108,6 +108,42 @@ returns an array with items like:
   },
   ...
 ```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/accounts/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_description": "City Oakland Grant: Community Development Block Grant",
+    "total": "6655657"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_description": "City Oakland Grant: Community Services Block Grant",
+    "total": "1241775"
+  },
+  ...
+```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/account-cats/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_category": "Business License Tax",
+    "total": "59240000"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "account_category": "Fines & Penalties",
+    "total": "27219589"
+  },
+  ...
+```
 #### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/depts/FY13-14
 returns an array with items like:
 ```
@@ -123,6 +159,24 @@ returns an array with items like:
     "fiscal_year_range": "FY13-14",
     "department": "Capital Improvement Projects",
     "total": "1500000"
+  },
+  ...
+```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/funds/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "2012 Refunding Reassessment Bonds-Debt Service",
+    "total": "432991"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "Alameda County: Emergency Dispatch Service Supplemental Assessment",
+    "total": "1913935"
   },
   ...
 ```
