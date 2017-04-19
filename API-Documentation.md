@@ -1,6 +1,22 @@
 # This is an informal documentation of the API as it currently stands **18 April 2017**
 ## Budget Expense endpoints
 ### (examples are shown using "FY13-14" for the fiscal year parameter
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "total": "1094533634"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY14-15",
+    "total": "1090122151"
+  },
+  ...
+```
 #### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/accounts/FY13-14
 returns an array with items like:
 ```
@@ -34,6 +50,24 @@ returns an array with items like:
     "fiscal_year_range": "FY13-14",
     "fund_description": "Alameda County: Emergency Dispatch Service Supplemental Assessment",
     "total": "1913935"
+  },
+  ...
+```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/depts/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "department": "Administrative Services",
+    "total": "50539644"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "department": "Capital Improvement Projects",
+    "total": "27455500"
   },
   ...
 ```
