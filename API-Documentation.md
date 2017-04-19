@@ -35,21 +35,21 @@ returns an array with items like:
   },
   ...
 ```
-#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/funds/FY13-14
-returns an array with items like: 
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/account-cats/FY13-14
+returns an array with items like:
 ```
 [
   {
     "budget_type": "1",
     "fiscal_year_range": "FY13-14",
-    "fund_description": "2012 Refunding Reassessment Bonds-Debt Service",
-    "total": "432991"
+    "account_category": " Allowances & Premiums",
+    "total": "14355017"
   },
   {
     "budget_type": "1",
     "fiscal_year_range": "FY13-14",
-    "fund_description": "Alameda County: Emergency Dispatch Service Supplemental Assessment",
-    "total": "1913935"
+    "account_category": " Misc. Personnel Adjustments",
+    "total": "4466133"
   },
   ...
 ```
@@ -68,6 +68,24 @@ returns an array with items like:
     "fiscal_year_range": "FY13-14",
     "department": "Capital Improvement Projects",
     "total": "27455500"
+  },
+  ...
+```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/funds/FY13-14
+returns an array with items like: 
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "2012 Refunding Reassessment Bonds-Debt Service",
+    "total": "432991"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "fund_description": "Alameda County: Emergency Dispatch Service Supplemental Assessment",
+    "total": "1913935"
   },
   ...
 ```
