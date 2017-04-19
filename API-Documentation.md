@@ -91,3 +91,38 @@ returns an array with items like:
 ```
 
 ## Budget Revenue endpoints
+### (again, examples are shown using "FY13-14" for the fiscal year parameter)
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "total": "1094522416"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY14-15",
+    "total": "1090238743"
+  },
+  ...
+```
+#### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-revenue/depts/FY13-14
+returns an array with items like:
+```
+[
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "department": "Administrative Services",
+    "total": "473419942"
+  },
+  {
+    "budget_type": "1",
+    "fiscal_year_range": "FY13-14",
+    "department": "Capital Improvement Projects",
+    "total": "1500000"
+  },
+  ...
+```
