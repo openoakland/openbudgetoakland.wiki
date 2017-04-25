@@ -1,9 +1,12 @@
 # This is an informal documentation of the API as it currently stands **18 April 2017**
 ## Glossary
-### Budget Types are numbered 1, 2, 3 as follows:
+### Budget Types 
+Numbered 1, 2, 3 as follows:
 1. Adopted budget passed by the City Council
 2. Midcycle adjusted budget passed by the City Council
 3. Proposed by the mayor at the beginning of the 2-year cycle
+### Fiscal Year Range
+Reflects the 2-year period covered by a budget.
 ## Budget Expense endpoints
 ### (examples are shown using "FY13-14" for the fiscal year parameter)
 #### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/
