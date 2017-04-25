@@ -6,7 +6,7 @@ Budget types are numbered 1, 2, 3 as follows:
 2. Midcycle adjustment to the budget passed by the City Council
 3. Budget proposed by the mayor at the beginning of the 2-year cycle
 ### Fiscal Year Range
-Reflects the 2-year period covered by a budget.
+Reflects the 2-year period covered by a budget. Each cycle begins July 1 of odd-numbered years.
 ## Budget Expense endpoints
 ### (examples are shown using "FY13-14" for the fiscal year parameter)
 #### http://dev-open-budget-oakland-administration.pantheonsite.io/wp-json/obo/v1/fiscal-years-expenses/
