@@ -1,7 +1,7 @@
 # This is an informal documentation of the API as it currently stands **18 April 2017**
 ## Glossary
-### Budget Types 
-Numbered 1, 2, 3 as follows:
+### Budget Type 
+Budget types are numbered 1, 2, 3 as follows:
 1. Adopted budget passed by the City Council
 2. Midcycle adjustment to the budget passed by the City Council
 3. Proposed by the mayor at the beginning of the 2-year cycle
