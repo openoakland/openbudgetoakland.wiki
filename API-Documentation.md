@@ -1,4 +1,4 @@
-# This is an informal documentation of the API as it currently stands **18 April 2017**
+# This is an informal documentation of the Open Budget Oakland API as it currently stands **18 April 2017**
 ## Glossary
 ### Budget Type 
 Budget types are numbered 1, 2, 3 as follows:
