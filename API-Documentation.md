@@ -4,7 +4,7 @@
 Budget types are numbered 1, 2, 3 as follows:
 1. Adopted budget passed by the City Council
 2. Midcycle adjustment to the budget passed by the City Council
-3. Proposed by the mayor at the beginning of the 2-year cycle
+3. Budget proposed by the mayor at the beginning of the 2-year cycle
 ### Fiscal Year Range
 Reflects the 2-year period covered by a budget.
 ## Budget Expense endpoints
