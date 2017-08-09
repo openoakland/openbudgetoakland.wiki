@@ -20,7 +20,7 @@ returns an array with items like:
   },
   {
     "budget_type": "1",
-    "fiscal_year_range": "FY14-15",
+    "fiscal_year_range": "FY13-14",
     "total": "1090122151"
   },
   ...
@@ -111,7 +111,7 @@ returns an array with items like:
   },
   {
     "budget_type": "1",
-    "fiscal_year_range": "FY14-15",
+    "fiscal_year_range": "FY13-14",
     "total": "1090238743"
   },
   ...
