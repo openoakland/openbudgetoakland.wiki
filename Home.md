@@ -1,2 +1,5 @@
 # Welcome to the openbudgetoakland wiki!
-## This wiki serves as an archive for documents relating to the Open Budget: Oakland project.
+This wiki serves as an archive for documents that help the Open Budget: Oakland project stay true to its mission.
+
+## Project Brief
+coming soon...
